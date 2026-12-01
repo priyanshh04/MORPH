@@ -1,6 +1,6 @@
 # MORPH
 
-**SIH26154 - GenAI Platform for Automated Content Transformation**
+**Multiformat Output Representation & Processing Hub**
 
 MORPH is a government/enterprise-grade AI content transformation platform for converting one trusted source into many audience-specific, language-specific, and channel-specific communication artifacts while preserving context, facts, and citations.
 
