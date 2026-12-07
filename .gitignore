@@ -1,0 +1,15 @@
+.neon
+.env.local
+
+node_modules/
+apps/web/app.backup.js
+
+.env
+.env.*
+!.env.example
+data/db.json
+data/db.json.tmp
+exports/
+*.traineddata*
+!.env.ollama.example
+.morph-models/

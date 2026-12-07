@@ -1,0 +1,34 @@
+{"task":"verify","text":"Applications close on 20 September 2026.","expected":"Supported","actual":"Supported","pass":true}
+{"task":"verify","text":"Applications close on 21 September 2026.","expected":"Contradicted","actual":"Contradicted","pass":true}
+{"task":"verify","text":"Eligible schools may receive INR 60,000.","expected":"Contradicted","actual":"Contradicted","pass":true}
+{"task":"verify","text":"Renewal requires a signed utilization report.","expected":"Supported","actual":"Supported","pass":true}
+{"task":"verify","text":"The director's phone number is 1234567890.","expected":"Unsupported","actual":"Unsupported","pass":true}
+{"task":"verify","text":"Private schools have no exceptions under this notice.","expected":"Contradicted","actual":"Partially supported","pass":false}
+{"task":"verify","text":"प्रवेश शुल्क ₹५० है।","expected":"Supported","actual":"Supported","pass":true}
+{"task":"ask","id":"deadline","mode":"built-in","provider":"local-source-engine","retrieved":[2,3],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":5}
+{"task":"ask","id":"deadline","mode":"ollama","provider":"configured-llm","retrieved":[2,3],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":16773}
+{"task":"ask","id":"exception","mode":"built-in","provider":"local-source-engine","retrieved":[1,2],"cited":[1],"expectedPages":[1],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":3}
+{"task":"ask","id":"exception","mode":"ollama","provider":"configured-llm","retrieved":[1,2],"cited":[1],"expectedPages":[1],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":10136}
+{"task":"ask","id":"renewal","mode":"built-in","provider":"local-source-engine","retrieved":[2],"cited":[],"expectedPages":[2],"retrievalHit":true,"answerMatch":false,"citationMatch":false,"milliseconds":1}
+{"task":"ask","id":"renewal","mode":"ollama","provider":"configured-llm","retrieved":[2],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":6000}
+{"task":"ask","id":"unknown","mode":"built-in","provider":"none","retrieved":[],"cited":[],"expectedPages":[],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":0}
+{"task":"ask","id":"unknown","mode":"ollama","provider":"none","retrieved":[],"cited":[],"expectedPages":[],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":0}
+{"task":"ask","id":"multi-page","mode":"built-in","provider":"local-source-engine","retrieved":[1,2],"cited":[1],"expectedPages":[1,2],"retrievalHit":true,"answerMatch":false,"citationMatch":false,"milliseconds":2}
+{"task":"ask","id":"multi-page","mode":"ollama","provider":"configured-llm","retrieved":[1,2],"cited":[1,2],"expectedPages":[1,2],"retrievalHit":true,"answerMatch":false,"citationMatch":true,"milliseconds":11114}
+{"task":"ask","id":"hindi-date","mode":"built-in","provider":"none","retrieved":[],"cited":[],"expectedPages":[2],"retrievalHit":false,"answerMatch":false,"citationMatch":false,"milliseconds":0}
+{"task":"ask","id":"hindi-date","mode":"ollama","provider":"none","retrieved":[],"cited":[],"expectedPages":[2],"retrievalHit":false,"answerMatch":false,"citationMatch":false,"milliseconds":0}
+{"task":"transform","outputType":"Citizen Simplifier","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":24842}
+{"task":"transform","outputType":"Officer Brief","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":22265}
+{"task":"transform","outputType":"Executive Summary","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":24012}
+{"task":"transform","outputType":"FAQ Generator","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":23478}
+{"task":"transform","outputType":"WhatsApp Generator","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":47990}
+{"task":"transform","outputType":"Social Media Generator","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":26746}
+{"task":"transform","outputType":"Presentation Generator","provider":"configured-llm","duplicates":true,"markerMapMatches":true,"milliseconds":24594}
+{"task":"transform","outputType":"Voice Script","provider":"configured-llm","duplicates":true,"markerMapMatches":true,"milliseconds":22937}
+{"task":"transform","outputType":"Press Release","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":24620}
+{"task":"transform","outputType":"SMS / Alert","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":22581}
+{"task":"transform","outputType":"Infographic Content","provider":"configured-llm","duplicates":true,"markerMapMatches":true,"milliseconds":23239}
+{"task":"transform","outputType":"Detailed Report","provider":"configured-llm","duplicates":true,"markerMapMatches":true,"milliseconds":21290}
+{"task":"transform","outputType":"Key Facts / Statistics","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":21128}
+{"task":"transform","outputType":"Action Checklist","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":21372}
+{"task":"multilingual","language":"Hindi","provider":"configured-llm","usesDevanagari":true,"datesMentioned":true,"hasCitations":true}

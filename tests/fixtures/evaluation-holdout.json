@@ -1,0 +1,31 @@
+{
+  "documents": [
+    {"id":"library","title":"Library renovation notice","pages":[
+      "The Riverside Library reading room will close for renovation on 12 January 2027. The returns desk will remain open each weekday.",
+      "The reading room will reopen on 2 February 2027. During the renovation, only registered members may request home delivery. New registrations are accepted at the returns desk."
+    ]},
+    {"id":"stock","title":"Clinic shipment inventory","pages":[
+      "The eastern clinic received 15 boxes of gloves and 9 cartons of masks.",
+      "The western clinic received 7 boxes of gloves and 6 cartons of masks."
+    ]},
+    {"id":"hindi","title":"सामुदायिक पुस्तकालय सूचना","pages":[
+      "सामुदायिक पुस्तकालय का पंजीकरण शुल्क २५० रुपये है। रविवार को पंजीकरण बंद रहता है।",
+      "सदस्यता के लिए आवेदन की अंतिम तिथि १८ मार्च २०२७ है।"
+    ]}
+  ],
+  "questions": [
+    {"id":"reopening","doc":"library","question":"When will the reading room reopen?","answer":"2 February 2027","pages":[2]},
+    {"id":"delivery","doc":"library","question":"Who may request home delivery during renovation?","answer":"registered members","pages":[2]},
+    {"id":"missing-capacity","doc":"library","question":"What is the seating capacity?","abstain":true,"pages":[]},
+    {"id":"mixed-unit-total","doc":"stock","question":"How many boxes of gloves did the two clinics receive in total?","answer":"\\b22\\b","pages":[1,2]},
+    {"id":"hindi-date","doc":"hindi","question":"सदस्यता के लिए आवेदन की अंतिम तिथि क्या है?","answer":"१८ मार्च २०२७|18 मार्च 2027","pages":[2]}
+  ],
+  "claims": [
+    {"doc":"library","text":"The reading room will reopen on 2 February 2027.","status":"Supported"},
+    {"doc":"library","text":"The reading room will reopen on 3 February 2027.","status":"Contradicted"},
+    {"doc":"library","text":"During the renovation, only registered members may request home delivery.","status":"Supported"},
+    {"doc":"library","text":"The library can seat 200 readers.","status":"Unsupported"},
+    {"doc":"library","text":"The reading room closes on 12 January 2027 and the returns desk will remain open each weekday.","expectedClaims":["Supported","Supported"]},
+    {"doc":"hindi","text":"सदस्यता के लिए आवेदन की अंतिम तिथि १८ मार्च २०२७ है।","status":"Supported"}
+  ]
+}

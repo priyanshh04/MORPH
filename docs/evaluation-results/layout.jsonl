@@ -1,0 +1,2 @@
+{"name":"mixed-script-page.pdf","pages":1,"cer":0,"expectedOrder":true,"exactBandsFound":6,"bands":6,"quality":"complete","ocr":[{"page":1,"confidence":94}],"milliseconds":19995}
+{"name":"columns-and-table.pdf","pages":1,"cer":0.1544,"expectedOrder":false,"exactBandsFound":4,"bands":7,"quality":"complete","ocr":[],"milliseconds":266}

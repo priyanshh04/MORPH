@@ -1,0 +1,31 @@
+{"task":"verify","text":"The reading room will reopen on 2 February 2027.","expected":"Supported","actual":"Supported","pass":true}
+{"task":"verify","text":"The reading room will reopen on 3 February 2027.","expected":"Contradicted","actual":"Contradicted","pass":true}
+{"task":"verify","text":"During the renovation, only registered members may request home delivery.","expected":"Supported","actual":"Supported","pass":true}
+{"task":"verify","text":"The library can seat 200 readers.","expected":"Unsupported","actual":"Unsupported","pass":true}
+{"task":"verify","text":"The reading room closes on 12 January 2027 and the returns desk will remain open each weekday.","expected":["Supported","Supported"],"actual":["Supported","Supported"],"pass":true}
+{"task":"verify","text":"सदस्यता के लिए आवेदन की अंतिम तिथि १८ मार्च २०२७ है।","expected":"Supported","actual":"Supported","pass":true}
+{"task":"ask","id":"reopening","mode":"built-in","provider":"local-source-engine","retrieved":[2,1],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":9}
+{"task":"ask","id":"reopening","mode":"ollama","provider":"configured-llm","retrieved":[2,1],"cited":[2,1],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":14567}
+{"task":"ask","id":"delivery","mode":"built-in","provider":"local-source-engine","retrieved":[2,1],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":4}
+{"task":"ask","id":"delivery","mode":"ollama","provider":"configured-llm","retrieved":[2,1],"cited":[2,1],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":15585}
+{"task":"ask","id":"missing-capacity","mode":"built-in","provider":"none","retrieved":[],"cited":[],"expectedPages":[],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":0}
+{"task":"ask","id":"missing-capacity","mode":"ollama","provider":"none","retrieved":[],"cited":[],"expectedPages":[],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":0}
+{"task":"ask","id":"mixed-unit-total","mode":"built-in","provider":"local-source-engine","retrieved":[1,2],"cited":[1,2],"expectedPages":[1,2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":1}
+{"task":"ask","id":"mixed-unit-total","mode":"ollama","provider":"local-source-engine","retrieved":[1,2],"cited":[1,2],"expectedPages":[1,2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":1}
+{"task":"ask","id":"hindi-date","mode":"built-in","provider":"local-source-engine","retrieved":[2,1],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":2}
+{"task":"ask","id":"hindi-date","mode":"ollama","provider":"configured-llm","retrieved":[2,1],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":25598}
+{"task":"transform","outputType":"Citizen Simplifier","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":23310}
+{"task":"transform","outputType":"Officer Brief","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":21833}
+{"task":"transform","outputType":"Executive Summary","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":20502}
+{"task":"transform","outputType":"FAQ Generator","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":20801}
+{"task":"transform","outputType":"WhatsApp Generator","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":22882}
+{"task":"transform","outputType":"Social Media Generator","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":33078}
+{"task":"transform","outputType":"Presentation Generator","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":24505}
+{"task":"transform","outputType":"Voice Script","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":21606}
+{"task":"transform","outputType":"Press Release","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":22718}
+{"task":"transform","outputType":"SMS / Alert","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":13706}
+{"task":"transform","outputType":"Infographic Content","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":25220}
+{"task":"transform","outputType":"Detailed Report","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":33736}
+{"task":"transform","outputType":"Key Facts / Statistics","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":22880}
+{"task":"transform","outputType":"Action Checklist","provider":"configured-llm","duplicates":false,"markerMapMatches":true,"milliseconds":20812}
+{"task":"multilingual","language":"Hindi","provider":"configured-llm","usesDevanagari":true,"datesMentioned":true,"hasCitations":true}

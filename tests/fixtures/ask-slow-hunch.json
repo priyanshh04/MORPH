@@ -1,0 +1,30 @@
+{
+  "titleIncludes": "The Slow Hunch",
+  "cases": [
+    ["definition","What is a Slow Hunch?"],
+    ["abstraction","Summarize the entire article in your own words."],
+    ["eureka","Why does the author challenge sudden Eureka moments?"],
+    ["darwin","Explain the significance of Darwin's example."],
+    ["relationship","What relationship exists between observation and innovation?"],
+    ["thesis","Identify the author's main argument and supporting evidence."],
+    ["critical","Critically analyse the article."],
+    ["counterargument","Construct a reasonable counterargument."],
+    ["apply","Explain how software developers can apply this concept."],
+    ["hindi","Generate a concise Hindi summary."],
+    ["assamese","Explain the concept in Assamese."],
+    ["new-example","Give an example not mentioned in the article."],
+    ["formula","What mathematical formula does the article propose?"],
+    ["award","In which year did Darwin receive the Nobel Prize?"],
+    ["citations","Provide the exact evidence supporting your previous answer."]
+  ],
+  "memory": [
+    "What is the central concept of this document?",
+    "Give me an example.",
+    "Why is that example important?",
+    "Explain the second point in more detail.",
+    "Make your previous answer shorter.",
+    "Translate it into Hindi.",
+    "Give me another example.",
+    "How does this apply to software development?"
+  ]
+}

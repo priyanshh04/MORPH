@@ -1,0 +1,1 @@
+{"test":"stream-request","model":"qwen3:1.7b","firstTokenMs":7751,"events":["status","first-token","preview","answer"],"citations":1}

@@ -1,0 +1,24 @@
+{
+  "documents": [
+    {"id":"library","title":"Neighborhood Library Pilot","pages":[
+      "The library piloted evening hours to serve residents who work during the day. On weekdays, the pilot ends on 21 September 2026. Bring proof of residence when applying for membership.",
+      "The branch counted 18 evening visits on Monday and 12 evening visits on Tuesday. The report did not measure customer satisfaction. The library kept hours open later because workers reported that daytime hours were inconvenient."
+    ]},
+    {"id":"workshop","title":"Workshop registration","pages":[
+      "The beginner workshop accepts adults only. Registration closes on 24 September 2026. Applicants must complete the form and email it to the workshop coordinator."
+    ]}
+  ],
+  "cases": [
+    {"id":"deadline","docs":["library"],"question":"What is the pilot's deadline?","expected":"21 September 2026","page":1},
+    {"id":"causality","docs":["library"],"question":"Why did the library keep later hours?","expected":"work|inconvenient","page":2},
+    {"id":"summary","docs":["library"],"question":"Summarize this report in your own words.","expected":"evening|daytime|hours","review":"Check synthesis, main objective, and unnecessary copying."},
+    {"id":"limitations","docs":["library"],"question":"Critically assess the pilot report's limitations.","expected":"satisfaction","review":"Verify source limitations and distinguish them from interpretation."},
+    {"id":"calculation","docs":["library"],"question":"What is the combined total of evening visits?","expected":"30","page":2},
+    {"id":"unsupported","docs":["library"],"question":"What was the mayor's favorite musical instrument?","abstain":true},
+    {"id":"comparison","docs":["library","workshop"],"question":"Compare the two deadlines in the reports.","expected":"21 September 2026[\\s\\S]*24 September 2026|24 September 2026[\\s\\S]*21 September 2026","review":"Both distinct source dates should appear."},
+    {"id":"compound","docs":["library"],"question":"Summarize the report, explain its central purpose, and identify one limitation.","expected":"satisfaction","review":"Manually check all three requested parts."},
+    {"id":"hindi","docs":["library"],"question":"Explain the pilot in Hindi.","expected":"[\\u0900-\\u097f]","review":"Script check alone does not establish translation quality."},
+    {"id":"assamese","docs":["library"],"question":"Explain the pilot in Assamese.","expected":"[\\u0980-\\u09ff]","review":"Script check alone does not establish Assamese language or accuracy."},
+    {"id":"general","docs":[],"question":"What is a bicycle?","mode":"general","expected":"wheel|pedal"}
+  ]
+}

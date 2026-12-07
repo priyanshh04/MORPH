@@ -1,0 +1,1 @@
+{"model":"qwen2.5:1.5b","totalRamGiB":16,"freeRamGiB":2,"question":"When does the pilot end?","contextCharacters":58,"direct":"Pilot ends on 21 September 2026.","directMs":3373,"pipeline":"The evening-hours library pilot ends on 21 September 2026. [1]","pipelineMs":5865,"provider":"configured-llm"}

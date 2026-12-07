@@ -1,0 +1,5 @@
+{"outputType":"Social Media Generator","provider":"configured-llm","usesCitations":true,"distinct":true}
+{"outputType":"Citizen Simplifier","provider":"configured-llm","usesCitations":true,"distinct":true}
+{"outputType":"Officer Brief","provider":"configured-llm","usesCitations":true,"distinct":true}
+{"outputType":"Executive Summary","provider":"configured-llm","usesCitations":true,"distinct":true}
+{"outputType":"Press Release","provider":"configured-llm","usesCitations":true,"distinct":true}

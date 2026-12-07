@@ -1,0 +1,34 @@
+{
+  "documents": [
+    {"id":"grant","title":"School grant notice","pages":[
+      "Only government schools are eligible. Private schools are not eligible, except registered community schools serving remote villages.",
+      "Eligible schools may receive INR 50,000. Applications close on 20 September 2026. Renewal requires a signed utilization report.",
+      "Regional offices publish approved applications. The notice contains no announcement about the date on which grants will be paid."
+    ]},
+    {"id":"shipment","title":"Shipment inventory","pages":[
+      "The north depot received 12 crates of books and 3 cartons of labels.",
+      "The south depot received 8 crates of books and 4 cartons of labels."
+    ]},
+    {"id":"hindi","title":"पुस्तकालय सूचना","pages":[
+      "पुस्तकालय सोमवार से शुक्रवार तक खुला रहता है। प्रवेश शुल्क ₹५० है।",
+      "आवेदन की अंतिम तिथि २१ सितंबर २०२६ है।"
+    ]}
+  ],
+  "questions": [
+    {"id":"deadline","doc":"grant","question":"What is the application deadline?","answer":"20 September 2026","pages":[2]},
+    {"id":"exception","doc":"grant","question":"What is the exception for private schools?","answer":"registered community schools","pages":[1]},
+    {"id":"renewal","doc":"grant","question":"What is required for renewal?","answer":"signed utilization report","pages":[2]},
+    {"id":"unknown","doc":"grant","question":"What is the director's phone number?","abstain":true,"pages":[]},
+    {"id":"multi-page","doc":"shipment","question":"How many crates of books did the two depots receive in total?","answer":"\\b20\\b","pages":[1,2]},
+    {"id":"hindi-date","doc":"hindi","question":"आवेदन की अंतिम तिथि क्या है?","answer":"२१ सितंबर २०२६|21 सितंबर 2026","pages":[2]}
+  ],
+  "claims": [
+    {"doc":"grant","text":"Applications close on 20 September 2026.","status":"Supported"},
+    {"doc":"grant","text":"Applications close on 21 September 2026.","status":"Contradicted"},
+    {"doc":"grant","text":"Eligible schools may receive INR 60,000.","status":"Contradicted"},
+    {"doc":"grant","text":"Renewal requires a signed utilization report.","status":"Supported"},
+    {"doc":"grant","text":"The director's phone number is 1234567890.","status":"Unsupported"},
+    {"doc":"grant","text":"Private schools have no exceptions under this notice.","status":"Contradicted"},
+    {"doc":"hindi","text":"प्रवेश शुल्क ₹५० है।","status":"Supported"}
+  ]
+}

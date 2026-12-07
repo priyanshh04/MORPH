@@ -1,0 +1,27 @@
+{"task":"verify","text":"Applications close on 20 September 2026.","expected":"Supported","actual":"Supported","pass":true}
+{"task":"verify","text":"Applications close on 21 September 2026.","expected":"Contradicted","actual":"Contradicted","pass":true}
+{"task":"verify","text":"Eligible schools may receive INR 60,000.","expected":"Contradicted","actual":"Contradicted","pass":true}
+{"task":"verify","text":"Renewal requires a signed utilization report.","expected":"Supported","actual":"Supported","pass":true}
+{"task":"verify","text":"The director's phone number is 1234567890.","expected":"Unsupported","actual":"Unsupported","pass":true}
+{"task":"verify","text":"Private schools have no exceptions under this notice.","expected":"Contradicted","actual":"Partially supported","pass":false}
+{"task":"verify","text":"प्रवेश शुल्क ₹५० है।","expected":"Supported","actual":"Supported","pass":true}
+{"task":"ask","id":"deadline","mode":"built-in","provider":"local-source-engine","retrieved":[2,3],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":31}
+{"task":"ask","id":"exception","mode":"built-in","provider":"local-source-engine","retrieved":[1,2],"cited":[1],"expectedPages":[1],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":8}
+{"task":"ask","id":"renewal","mode":"built-in","provider":"local-source-engine","retrieved":[2],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":1}
+{"task":"ask","id":"unknown","mode":"built-in","provider":"none","retrieved":[],"cited":[],"expectedPages":[],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":0}
+{"task":"ask","id":"multi-page","mode":"built-in","provider":"local-source-engine","retrieved":[1,2],"cited":[1,2],"expectedPages":[1,2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":2}
+{"task":"ask","id":"hindi-date","mode":"built-in","provider":"local-source-engine","retrieved":[2,1],"cited":[2],"expectedPages":[2],"retrievalHit":true,"answerMatch":true,"citationMatch":true,"milliseconds":3}
+{"task":"transform","outputType":"Citizen Simplifier","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":21}
+{"task":"transform","outputType":"Officer Brief","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":2}
+{"task":"transform","outputType":"Executive Summary","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":1}
+{"task":"transform","outputType":"FAQ Generator","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":3}
+{"task":"transform","outputType":"WhatsApp Generator","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":2}
+{"task":"transform","outputType":"Social Media Generator","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":1}
+{"task":"transform","outputType":"Presentation Generator","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":5}
+{"task":"transform","outputType":"Voice Script","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":11}
+{"task":"transform","outputType":"Press Release","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":15}
+{"task":"transform","outputType":"SMS / Alert","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":1}
+{"task":"transform","outputType":"Infographic Content","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":6}
+{"task":"transform","outputType":"Detailed Report","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":25}
+{"task":"transform","outputType":"Key Facts / Statistics","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":1}
+{"task":"transform","outputType":"Action Checklist","provider":"local-source-engine","duplicates":false,"markerMapMatches":true,"milliseconds":2}
