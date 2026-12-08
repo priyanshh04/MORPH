@@ -1,0 +1,38 @@
+{
+  "pdf_pages": 5,
+  "word_pages": 5,
+  "references": 13,
+  "first_reference_year": 2023,
+  "display_equations": 5,
+  "data_tables": 3,
+  "source_metrics_checked": 132,
+  "pdf_author_positions_pt": [
+    {
+      "center": 144.022820412,
+      "top": 149.93795816800002
+    },
+    {
+      "center": 305.99997468799995,
+      "top": 149.937968168
+    },
+    {
+      "center": 467.98801444800006,
+      "top": 149.9379781680001
+    }
+  ],
+  "word_author_positions_pt": [
+    {
+      "center": 132.83700000000002,
+      "top": 110.69200000000001
+    },
+    {
+      "center": 306.112,
+      "top": 110.69200000000001
+    },
+    {
+      "center": 478.852,
+      "top": 110.69200000000001
+    }
+  ],
+  "local_shared_ten_word_sequences": []
+}

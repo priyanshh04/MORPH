@@ -1,0 +1,152 @@
+{
+  "rag": {
+    "bib": "@misc{rag,\n  author = {Lewis, Patrick and Perez, Ethan and Piktus, Aleksandra and Petroni, Fabio and Karpukhin, Vladimir and Goyal, Naman and Küttler, Heinrich and Lewis, Mike and Yih, Wen-tau and Rocktäschel, Tim and Riedel, Sebastian and Kiela, Douwe},\n  title = {{Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks}},\n  year = {2020},\n  howpublished = {arXiv:2005.11401},\n  doi = {10.48550/arXiv.2005.11401},\n  url = {https://arxiv.org/abs/2005.11401}\n}",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+  },
+  "dpr": {
+    "bib": "@inproceedings{dpr,\n    title = \"Dense Passage Retrieval for Open-Domain Question Answering\",\n    author = \"Karpukhin, Vladimir  and\n      Oguz, Barlas  and\n      Min, Sewon  and\n      Lewis, Patrick  and\n      Wu, Ledell  and\n      Edunov, Sergey  and\n      Chen, Danqi  and\n      Yih, Wen-tau\",\n    editor = \"Webber, Bonnie  and\n      Cohn, Trevor  and\n      He, Yulan  and\n      Liu, Yang\",\n    booktitle = \"Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing ({EMNLP})\",\n    month = nov,\n    year = \"2020\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2020.emnlp-main.550/\",\n    doi = \"10.18653/v1/2020.emnlp-main.550\",\n    pages = \"6769--6781\"\n}",
+    "url": "https://aclanthology.org/2020.emnlp-main.550/",
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering"
+  },
+  "bm25": {
+    "bib": "@article{bm25,\n  author = {Stephen Robertson and Hugo Zaragoza},\n  title = {{The Probabilistic Relevance Framework: BM25 and Beyond}},\n  year = {2009},\n  journal = {Foundations and Trends® in Information Retrieval},\n  doi = {10.1561/1500000019},\n  pages = {1--174},\n  url = {https://doi.org/10.1561/1500000019}\n}",
+    "url": "https://doi.org/10.1561/1500000019",
+    "title": "The Probabilistic Relevance Framework: BM25 and Beyond"
+  },
+  "rrf": {
+    "bib": "@inproceedings{rrf,\n  author = {Gordon V. Cormack and Charles L A Clarke and Stefan Buettcher},\n  title = {{Reciprocal rank fusion outperforms condorcet and individual rank learning methods}},\n  year = {2009},\n  booktitle = {Proceedings of the 32nd international ACM SIGIR conference on Research and development in information retrieval},\n  doi = {10.1145/1571941.1572114},\n  pages = {758--759},\n  url = {https://doi.org/10.1145/1571941.1572114}\n}",
+    "url": "https://doi.org/10.1145/1571941.1572114",
+    "title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods"
+  },
+  "beir": {
+    "bib": "@misc{beir,\n  author = {Thakur, Nandan and Reimers, Nils and Rücklé, Andreas and Srivastava, Abhishek and Gurevych, Iryna},\n  title = {{BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models}},\n  year = {2021},\n  howpublished = {arXiv:2104.08663},\n  doi = {10.48550/arXiv.2104.08663},\n  url = {https://arxiv.org/abs/2104.08663}\n}",
+    "url": "https://arxiv.org/abs/2104.08663",
+    "title": "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models"
+  },
+  "nomic": {
+    "bib": "@misc{nomic,\n  author = {Nussbaum, Zach and Morris, John X. and Duderstadt, Brandon and Mulyar, Andriy},\n  title = {{Nomic Embed: Training a Reproducible Long Context Text Embedder}},\n  year = {2024},\n  howpublished = {arXiv:2402.01613},\n  doi = {10.48550/arXiv.2402.01613},\n  url = {https://arxiv.org/abs/2402.01613}\n}",
+    "url": "https://arxiv.org/abs/2402.01613",
+    "title": "Nomic Embed: Training a Reproducible Long Context Text Embedder"
+  },
+  "alce": {
+    "bib": "@inproceedings{alce,\n    title = \"Enabling Large Language Models to Generate Text with Citations\",\n    author = \"Gao, Tianyu  and\n      Yen, Howard  and\n      Yu, Jiatong  and\n      Chen, Danqi\",\n    editor = \"Bouamor, Houda  and\n      Pino, Juan  and\n      Bali, Kalika\",\n    booktitle = \"Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing\",\n    month = dec,\n    year = \"2023\",\n    address = \"Singapore\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2023.emnlp-main.398/\",\n    doi = \"10.18653/v1/2023.emnlp-main.398\",\n    pages = \"6465--6488\"\n}",
+    "url": "https://aclanthology.org/2023.emnlp-main.398/",
+    "title": "Enabling Large Language Models to Generate Text with Citations"
+  },
+  "factscore": {
+    "bib": "@inproceedings{factscore,\n    title = \"{FA}ct{S}core: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation\",\n    author = \"Min, Sewon  and\n      Krishna, Kalpesh  and\n      Lyu, Xinxi  and\n      Lewis, Mike  and\n      Yih, Wen-tau  and\n      Koh, Pang  and\n      Iyyer, Mohit  and\n      Zettlemoyer, Luke  and\n      Hajishirzi, Hannaneh\",\n    editor = \"Bouamor, Houda  and\n      Pino, Juan  and\n      Bali, Kalika\",\n    booktitle = \"Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing\",\n    month = dec,\n    year = \"2023\",\n    address = \"Singapore\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2023.emnlp-main.741/\",\n    doi = \"10.18653/v1/2023.emnlp-main.741\",\n    pages = \"12076--12100\"\n}",
+    "url": "https://aclanthology.org/2023.emnlp-main.741/",
+    "title": "{FA}ct{S}core: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation"
+  },
+  "fever": {
+    "bib": "@inproceedings{fever,\n    title = \"{FEVER}: a Large-scale Dataset for Fact Extraction and {VER}ification\",\n    author = \"Thorne, James  and\n      Vlachos, Andreas  and\n      Christodoulopoulos, Christos  and\n      Mittal, Arpit\",\n    editor = \"Walker, Marilyn  and\n      Ji, Heng  and\n      Stent, Amanda\",\n    booktitle = \"Proceedings of the 2018 Conference of the {N}orth {A}merican Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human Language Technologies, Volume 1 (Long Papers)\",\n    month = jun,\n    year = \"2018\",\n    address = \"New Orleans, Louisiana\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/N18-1074/\",\n    doi = \"10.18653/v1/N18-1074\",\n    pages = \"809--819\"\n}",
+    "url": "https://aclanthology.org/N18-1074/",
+    "title": "{FEVER}: a Large-scale Dataset for Fact Extraction and {VER}ification"
+  },
+  "nli": {
+    "bib": "@inproceedings{nli,\n    title = \"A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference\",\n    author = \"Williams, Adina  and\n      Nangia, Nikita  and\n      Bowman, Samuel R.\",\n    editor = \"Walker, Marilyn  and\n      Ji, Heng  and\n      Stent, Amanda\",\n    booktitle = \"Proceedings of the 2018 Conference of the {N}orth {A}merican Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human Language Technologies, Volume 1 (Long Papers)\",\n    month = jun,\n    year = \"2018\",\n    address = \"New Orleans, Louisiana\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/N18-1101/\",\n    doi = \"10.18653/v1/N18-1101\",\n    pages = \"1112--1122\"\n}",
+    "url": "https://aclanthology.org/N18-1101/",
+    "title": "A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference"
+  },
+  "summa": {
+    "bib": "@inproceedings{summa,\n    title = \"On Faithfulness and Factuality in Abstractive Summarization\",\n    author = \"Maynez, Joshua  and\n      Narayan, Shashi  and\n      Bohnet, Bernd  and\n      McDonald, Ryan\",\n    editor = \"Jurafsky, Dan  and\n      Chai, Joyce  and\n      Schluter, Natalie  and\n      Tetreault, Joel\",\n    booktitle = \"Proceedings of the 58th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics\",\n    month = jul,\n    year = \"2020\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2020.acl-main.173/\",\n    doi = \"10.18653/v1/2020.acl-main.173\",\n    pages = \"1906--1919\"\n}",
+    "url": "https://aclanthology.org/2020.acl-main.173/",
+    "title": "On Faithfulness and Factuality in Abstractive Summarization"
+  },
+  "factcc": {
+    "bib": "@misc{factcc,\n  author = {Kryściński, Wojciech and McCann, Bryan and Xiong, Caiming and Socher, Richard},\n  title = {{Evaluating the Factual Consistency of Abstractive Text Summarization}},\n  year = {2019},\n  howpublished = {arXiv:1910.12840},\n  doi = {10.48550/arXiv.1910.12840},\n  url = {https://arxiv.org/abs/1910.12840}\n}",
+    "url": "https://arxiv.org/abs/1910.12840",
+    "title": "Evaluating the Factual Consistency of Abstractive Text Summarization"
+  },
+  "ragas": {
+    "bib": "@misc{ragas,\n  author = {Es, Shahul and James, Jithin and Espinosa-Anke, Luis and Schockaert, Steven},\n  title = {{Ragas: Automated Evaluation of Retrieval Augmented Generation}},\n  year = {2023},\n  howpublished = {arXiv:2309.15217},\n  doi = {10.48550/arXiv.2309.15217},\n  url = {https://arxiv.org/abs/2309.15217}\n}",
+    "url": "https://arxiv.org/abs/2309.15217",
+    "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation"
+  },
+  "lost": {
+    "bib": "@misc{lost,\n  author = {Liu, Nelson F. and Lin, Kevin and Hewitt, John and Paranjape, Ashwin and Bevilacqua, Michele and Petroni, Fabio and Liang, Percy},\n  title = {{Lost in the Middle: How Language Models Use Long Contexts}},\n  year = {2023},\n  howpublished = {arXiv:2307.03172},\n  doi = {10.48550/arXiv.2307.03172},\n  url = {https://arxiv.org/abs/2307.03172}\n}",
+    "url": "https://arxiv.org/abs/2307.03172",
+    "title": "Lost in the Middle: How Language Models Use Long Contexts"
+  },
+  "selfrag": {
+    "bib": "@misc{selfrag,\n  author = {Asai, Akari and Wu, Zeqiu and Wang, Yizhong and Sil, Avirup and Hajishirzi, Hannaneh},\n  title = {{Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection}},\n  year = {2023},\n  howpublished = {arXiv:2310.11511},\n  doi = {10.48550/arXiv.2310.11511},\n  url = {https://arxiv.org/abs/2310.11511}\n}",
+    "url": "https://arxiv.org/abs/2310.11511",
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
+  },
+  "rgb": {
+    "bib": "@misc{rgb,\n  author = {Chen, Jiawei and Lin, Hongyu and Han, Xianpei and Sun, Le},\n  title = {{Benchmarking Large Language Models in Retrieval-Augmented Generation}},\n  year = {2023},\n  howpublished = {arXiv:2309.01431},\n  doi = {10.48550/arXiv.2309.01431},\n  url = {https://arxiv.org/abs/2309.01431}\n}",
+    "url": "https://arxiv.org/abs/2309.01431",
+    "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation"
+  },
+  "canard": {
+    "bib": "@inproceedings{canard,\n    title = \"Can You Unpack That? Learning to Rewrite Questions-in-Context\",\n    author = \"Elgohary, Ahmed  and\n      Peskov, Denis  and\n      Boyd-Graber, Jordan\",\n    editor = \"Inui, Kentaro  and\n      Jiang, Jing  and\n      Ng, Vincent  and\n      Wan, Xiaojun\",\n    booktitle = \"Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing ({EMNLP}-{IJCNLP})\",\n    month = nov,\n    year = \"2019\",\n    address = \"Hong Kong, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/D19-1605/\",\n    doi = \"10.18653/v1/D19-1605\",\n    pages = \"5918--5924\"\n}",
+    "url": "https://aclanthology.org/D19-1605/",
+    "title": "Can You Unpack That? Learning to Rewrite Questions-in-Context"
+  },
+  "qrecc": {
+    "bib": "@misc{qrecc,\n  author = {Anantha, Raviteja and Vakulenko, Svitlana and Tu, Zhucheng and Longpre, Shayne and Pulman, Stephen and Chappidi, Srinivas},\n  title = {{Open-Domain Question Answering Goes Conversational via Question Rewriting}},\n  year = {2020},\n  howpublished = {arXiv:2010.04898},\n  doi = {10.48550/arXiv.2010.04898},\n  url = {https://arxiv.org/abs/2010.04898}\n}",
+    "url": "https://arxiv.org/abs/2010.04898",
+    "title": "Open-Domain Question Answering Goes Conversational via Question Rewriting"
+  },
+  "tydi": {
+    "bib": "@misc{tydi,\n  author = {Clark, Jonathan H. and Choi, Eunsol and Collins, Michael and Garrette, Dan and Kwiatkowski, Tom and Nikolaev, Vitaly and Palomaki, Jennimaria},\n  title = {{TyDi QA: A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages}},\n  year = {2020},\n  howpublished = {arXiv:2003.05002},\n  doi = {10.48550/arXiv.2003.05002},\n  url = {https://arxiv.org/abs/2003.05002}\n}",
+    "url": "https://arxiv.org/abs/2003.05002",
+    "title": "TyDi QA: A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages"
+  },
+  "miracl": {
+    "bib": "@misc{miracl,\n  author = {Zhang, Xinyu and Thakur, Nandan and Ogundepo, Odunayo and Kamalloo, Ehsan and Alfonso-Hermelo, David and Li, Xiaoguang and Liu, Qun and Rezagholizadeh, Mehdi and Lin, Jimmy},\n  title = {{Making a MIRACL: Multilingual Information Retrieval Across a Continuum of Languages}},\n  year = {2022},\n  howpublished = {arXiv:2210.09984},\n  doi = {10.48550/arXiv.2210.09984},\n  url = {https://arxiv.org/abs/2210.09984}\n}",
+    "url": "https://arxiv.org/abs/2210.09984",
+    "title": "Making a MIRACL: Multilingual Information Retrieval Across a Continuum of Languages"
+  },
+  "nllb": {
+    "bib": "@article{nllb,\n  author = {NLLB Team and Marta R. Costa-jussà and James Cross and Onur Çelebi and Maha Elbayad and Kenneth Heafield and Kevin Heffernan and Elahe Kalbassi and Janice Lam and Daniel Licht and others},\n  title = {{Scaling neural machine translation to 200 languages}},\n  year = {2024},\n  journal = {Nature},\n  doi = {10.1038/s41586-024-07335-x},\n  pages = {841--846},\n  url = {https://doi.org/10.1038/s41586-024-07335-x}\n}",
+    "url": "https://doi.org/10.1038/s41586-024-07335-x",
+    "title": "Scaling neural machine translation to 200 languages"
+  },
+  "indic": {
+    "bib": "@misc{indic,\n  author = {Gala, Jay and Chitale, Pranjal A. and AK, Raghavan and Gumma, Varun and Doddapaneni, Sumanth and Kumar, Aswanth and Nawale, Janki and Sujatha, Anupama and Puduppully, Ratish and Raghavan, Vivek and others},\n  title = {{IndicTrans2: Towards High-Quality and Accessible Machine Translation Models for all 22 Scheduled Indian Languages}},\n  year = {2023},\n  howpublished = {arXiv:2305.16307},\n  doi = {10.48550/arXiv.2305.16307},\n  url = {https://arxiv.org/abs/2305.16307}\n}",
+    "url": "https://arxiv.org/abs/2305.16307",
+    "title": "IndicTrans2: Towards High-Quality and Accessible Machine Translation Models for all 22 Scheduled Indian Languages"
+  },
+  "layoutlm": {
+    "bib": "@misc{layoutlm,\n  author = {Xu, Yiheng and Li, Minghao and Cui, Lei and Huang, Shaohan and Wei, Furu and Zhou, Ming},\n  title = {{LayoutLM: Pre-training of Text and Layout for Document Image Understanding}},\n  year = {2019},\n  howpublished = {arXiv:1912.13318},\n  doi = {10.48550/arXiv.1912.13318},\n  url = {https://arxiv.org/abs/1912.13318}\n}",
+    "url": "https://arxiv.org/abs/1912.13318",
+    "title": "LayoutLM: Pre-training of Text and Layout for Document Image Understanding"
+  },
+  "docvqa": {
+    "bib": "@misc{docvqa,\n  author = {Mathew, Minesh and Karatzas, Dimosthenis and Jawahar, C. V.},\n  title = {{DocVQA: A Dataset for VQA on Document Images}},\n  year = {2020},\n  howpublished = {arXiv:2007.00398},\n  doi = {10.48550/arXiv.2007.00398},\n  url = {https://arxiv.org/abs/2007.00398}\n}",
+    "url": "https://arxiv.org/abs/2007.00398",
+    "title": "DocVQA: A Dataset for VQA on Document Images"
+  },
+  "donut": {
+    "bib": "@misc{donut,\n  author = {Kim, Geewook and Hong, Teakgyu and Yim, Moonbin and Nam, Jeongyeon and Park, Jinyoung and Yim, Jinyeong and Hwang, Wonseok and Yun, Sangdoo and Han, Dongyoon and Park, Seunghyun},\n  title = {{OCR-free Document Understanding Transformer}},\n  year = {2021},\n  howpublished = {arXiv:2111.15664},\n  doi = {10.48550/arXiv.2111.15664},\n  url = {https://arxiv.org/abs/2111.15664}\n}",
+    "url": "https://arxiv.org/abs/2111.15664",
+    "title": "OCR-free Document Understanding Transformer"
+  },
+  "tesseract": {
+    "bib": "@inproceedings{tesseract,\n  author = {R. Smith},\n  title = {{An Overview of the Tesseract OCR Engine}},\n  year = {2007},\n  booktitle = {Ninth International Conference on Document Analysis and Recognition (ICDAR 2007) Vol 2},\n  doi = {10.1109/ICDAR.2007.4376991},\n  pages = {629--633},\n  url = {https://doi.org/10.1109/ICDAR.2007.4376991}\n}",
+    "url": "https://doi.org/10.1109/ICDAR.2007.4376991",
+    "title": "An Overview of the Tesseract OCR Engine"
+  },
+  "qwen25": {
+    "bib": "@misc{qwen25,\n  author = {Qwen and : and Yang, An and Yang, Baosong and Zhang, Beichen and Hui, Binyuan and Zheng, Bo and Yu, Bowen and Li, Chengyuan and Liu, Dayiheng and others},\n  title = {{Qwen2.5 Technical Report}},\n  year = {2024},\n  howpublished = {arXiv:2412.15115},\n  doi = {10.48550/arXiv.2412.15115},\n  url = {https://arxiv.org/abs/2412.15115}\n}",
+    "url": "https://arxiv.org/abs/2412.15115",
+    "title": "Qwen2.5 Technical Report"
+  },
+  "qwen3": {
+    "bib": "@misc{qwen3,\n  author = {Yang, An and Li, Anfeng and Yang, Baosong and Zhang, Beichen and Hui, Binyuan and Zheng, Bo and Yu, Bowen and Gao, Chang and Huang, Chengen and Lv, Chenxu and others},\n  title = {{Qwen3 Technical Report}},\n  year = {2025},\n  howpublished = {arXiv:2505.09388},\n  doi = {10.48550/arXiv.2505.09388},\n  url = {https://arxiv.org/abs/2505.09388}\n}",
+    "url": "https://arxiv.org/abs/2505.09388",
+    "title": "Qwen3 Technical Report"
+  },
+  "squad2": {
+    "bib": "@inproceedings{squad2,\n    title = \"Know What You Don{'}t Know: Unanswerable Questions for {SQ}u{AD}\",\n    author = \"Rajpurkar, Pranav  and\n      Jia, Robin  and\n      Liang, Percy\",\n    editor = \"Gurevych, Iryna  and\n      Miyao, Yusuke\",\n    booktitle = \"Proceedings of the 56th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 2: Short Papers)\",\n    month = jul,\n    year = \"2018\",\n    address = \"Melbourne, Australia\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/P18-2124/\",\n    doi = \"10.18653/v1/P18-2124\",\n    pages = \"784--789\"\n}",
+    "url": "https://aclanthology.org/P18-2124/",
+    "title": "Know What You Don{'}t Know: Unanswerable Questions for {SQ}u{AD}"
+  },
+  "datasheets": {
+    "bib": "@misc{datasheets,\n  author = {Gebru, Timnit and Morgenstern, Jamie and Vecchione, Briana and Vaughan, Jennifer Wortman and Wallach, Hanna and Daumé III, Hal and Crawford, Kate},\n  title = {{Datasheets for Datasets}},\n  year = {2018},\n  howpublished = {arXiv:1803.09010},\n  doi = {10.48550/arXiv.1803.09010},\n  url = {https://arxiv.org/abs/1803.09010}\n}",
+    "url": "https://arxiv.org/abs/1803.09010",
+    "title": "Datasheets for Datasets"
+  }
+}

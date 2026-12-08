@@ -1,0 +1,12 @@
+{
+  "started": "2026-12-07T14:01:36.9307069+05:30",
+  "ended": "2026-12-07T14:01:39.0075613+05:30",
+  "command": "node tests/ask-conversation-evaluation.js",
+  "node": "v24.15.0",
+  "provider": "DemoAIProvider (no external inference)",
+  "cpu": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel",
+  "fixtures": 10,
+  "answer_pattern_matches": 7,
+  "citation_checks": 10,
+  "joint_success": 7
+}

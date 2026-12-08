@@ -1,0 +1,20 @@
+id,capability,status,implementation,evaluation_or_scope
+I01,Source ingestion and extraction,Implemented,apps/api/server.js | packages/ai/document.js | packages/ai/office.js,Page metadata varies by input format
+I02,PDF layout and indexed page evidence,Implemented,packages/ai/pdf-layout.js | packages/ai/document.js,layout.jsonl and required-page fixture checks
+I03,OCR evidence and quality warnings,Implemented,packages/ai/document.js | packages/ai/extraction-quality.js,English OCR remains in scope and Hindi OCR records are historical
+I04,User-supplied public links,Implemented,packages/ai/link-source.js,Ingestion of an explicit source URL
+I05,Manual source selection and bounded history,Implemented,apps/api/server.js | packages/ai/conversation.js,Article and memory rubrics sample intended behavior
+I06,Task planning and evidence coverage,Implemented,packages/ai/conversation.js | packages/ai/provider.js,Targeted and broad-query paths with limited fixture checks
+I07,Lexical ranking and optional embeddings,Implemented,packages/ai/document.js | packages/ai/retrieval.js | packages/database/vector.js,Combined-system results only
+I08,Reciprocal rank fusion and vector fallback,Implemented,packages/ai/retrieval.js | packages/database/store.js,No isolated dense-versus-lexical ablation
+I09,Local and built-in providers,Implemented,packages/ai/model.js | packages/ai/provider.js,Recorded Ollama and deterministic runs
+I10,Streaming preview and checked final response,Implemented,apps/api/server.js | packages/ai/model.js,Single first-text latency trace
+I11,Exact facts and source citation checks,Implemented,packages/ai/provider.js | packages/ai/verification.js,Marker resolution and fixture page and quote checks
+I12,Claim support and contradiction heuristics,Implemented,packages/ai/verification.js,Standalone exact label checks on development and holdout fixtures
+I13,Multilingual query and response handling,Implemented,packages/ai/conversation.js | packages/ai/language-control.js | packages/ai/local-translation.js,Targeted Hindi and Assamese value and page checks
+I14,Translation preservation guard,Implemented,packages/ai/local-translation.js | packages/ai/verification.js,Selected value comparisons with residual fluency risk
+I15,Fourteen configurable artifact types,Implemented,packages/ai/provider.js | apps/api/server.js,Recorded grant and library runs
+I16,Artifact review and export gating,Implemented,apps/api/server.js | packages/shared/export.js,Version-specific review workflow and selected format diagnostics
+I17,Local persistence and PostgreSQL vector path,Implemented and selectively validated,packages/database/store.js | packages/database/vector.js | packages/database/migrations/001-record-storage.sql,No managed PostgreSQL performance or availability claim
+I18,Independent broad semantic adjudication,Future experiment,docs/CAPSTONE-EVALUATION.md,Requires fresh cases and independent reviewers
+I19,Commercial equivalence or organization deployment,Outside study scope,docs/CAPSTONE-EVALUATION.md,Academic capstone and local measurements

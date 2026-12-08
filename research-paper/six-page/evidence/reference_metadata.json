@@ -1,0 +1,67 @@
+{
+  "selfrag": {
+    "bib": "@inproceedings{selfrag,\n  author = {Akari Asai and Zeqi Wu and Yizhong Wang and Avirup Sil and Hannaneh Hajishirzi},\n  title = {{Self-RAG}: Learning to Retrieve, Generate, and Critique through Self-Reflection},\n  booktitle = {International Conference on Learning Representations},\n  year = {2024},\n  url = {https://openreview.net/forum?id=hSyW5go0v8}\n}",
+    "url": "https://openreview.net/forum?id=hSyW5go0v8",
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
+  },
+  "nomic": {
+    "bib": "@misc{nomic,\n  author = {Nussbaum, Zach and Morris, John X. and Duderstadt, Brandon and Mulyar, Andriy},\n  title = {{Nomic Embed: Training a Reproducible Long Context Text Embedder}},\n  year = {2024},\n  howpublished = {arXiv:2402.01613},\n  doi = {10.48550/arXiv.2402.01613},\n  url = {https://arxiv.org/abs/2402.01613}\n}",
+    "url": "https://arxiv.org/abs/2402.01613",
+    "title": "Nomic Embed: Training a Reproducible Long Context Text Embedder"
+  },
+  "alce": {
+    "bib": "@inproceedings{alce,\n    title = \"Enabling Large Language Models to Generate Text with Citations\",\n    author = \"Gao, Tianyu  and\n      Yen, Howard  and\n      Yu, Jiatong  and\n      Chen, Danqi\",\n    editor = \"Bouamor, Houda  and\n      Pino, Juan  and\n      Bali, Kalika\",\n    booktitle = \"Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing\",\n    month = dec,\n    year = \"2023\",\n    address = \"Singapore\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2023.emnlp-main.398/\",\n    doi = \"10.18653/v1/2023.emnlp-main.398\",\n    pages = \"6465--6488\"\n}",
+    "url": "https://aclanthology.org/2023.emnlp-main.398/",
+    "title": "Enabling Large Language Models to Generate Text with Citations"
+  },
+  "factscore": {
+    "bib": "@inproceedings{factscore,\n    title = \"{FA}ct{S}core: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation\",\n    author = \"Min, Sewon  and\n      Krishna, Kalpesh  and\n      Lyu, Xinxi  and\n      Lewis, Mike  and\n      Yih, Wen-tau  and\n      Koh, Pang  and\n      Iyyer, Mohit  and\n      Zettlemoyer, Luke  and\n      Hajishirzi, Hannaneh\",\n    editor = \"Bouamor, Houda  and\n      Pino, Juan  and\n      Bali, Kalika\",\n    booktitle = \"Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing\",\n    month = dec,\n    year = \"2023\",\n    address = \"Singapore\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2023.emnlp-main.741/\",\n    doi = \"10.18653/v1/2023.emnlp-main.741\",\n    pages = \"12076--12100\"\n}",
+    "url": "https://aclanthology.org/2023.emnlp-main.741/",
+    "title": "{FA}ct{S}core: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation"
+  },
+  "ragas": {
+    "bib": "@inproceedings{ragas,\n    title = \"{RAGA}s: Automated Evaluation of Retrieval Augmented Generation\",\n    author = \"Es, Shahul  and\n      James, Jithin  and\n      Espinosa Anke, Luis  and\n      Schockaert, Steven\",\n    editor = \"Aletras, Nikolaos  and\n      De Clercq, Orphee\",\n    booktitle = \"Proceedings of the 18th Conference of the {E}uropean Chapter of the {A}ssociation for {C}omputational {L}inguistics: System Demonstrations\",\n    month = mar,\n    year = \"2024\",\n    address = \"St. Julians, Malta\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.eacl-demo.16/\",\n    doi = \"10.18653/v1/2024.eacl-demo.16\",\n    pages = \"150--158\"\n}",
+    "url": "https://aclanthology.org/2024.eacl-demo.16/",
+    "title": "{RAGA}s: Automated Evaluation of Retrieval Augmented Generation"
+  },
+  "lost": {
+    "bib": "@article{lost,\n    title = \"Lost in the Middle: How Language Models Use Long Contexts\",\n    author = \"Liu, Nelson F.  and\n      Lin, Kevin  and\n      Hewitt, John  and\n      Paranjape, Ashwin  and\n      Bevilacqua, Michele  and\n      Petroni, Fabio  and\n      Liang, Percy\",\n    journal = \"Transactions of the Association for Computational Linguistics\",\n    volume = \"12\",\n    year = \"2024\",\n    address = \"Cambridge, MA\",\n    publisher = \"MIT Press\",\n    url = \"https://aclanthology.org/2024.tacl-1.9/\",\n    doi = \"10.1162/tacl_a_00638\",\n    pages = \"157--173\"\n}",
+    "url": "https://aclanthology.org/2024.tacl-1.9/",
+    "title": "Lost in the Middle: How Language Models Use Long Contexts"
+  },
+  "convgqr": {
+    "bib": "@inproceedings{convgqr,\n    title = \"{C}onv{GQR}: Generative Query Reformulation for Conversational Search\",\n    author = \"Mo, Fengran  and\n      Mao, Kelong  and\n      Zhu, Yutao  and\n      Wu, Yihong  and\n      Huang, Kaiyu  and\n      Nie, Jian-Yun\",\n    editor = \"Rogers, Anna  and\n      Boyd-Graber, Jordan  and\n      Okazaki, Naoaki\",\n    booktitle = \"Proceedings of the 61st Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)\",\n    month = jul,\n    year = \"2023\",\n    address = \"Toronto, Canada\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2023.acl-long.274/\",\n    doi = \"10.18653/v1/2023.acl-long.274\",\n    pages = \"4998--5012\"\n}",
+    "url": "https://aclanthology.org/2023.acl-long.274/",
+    "title": "{C}onv{GQR}: Generative Query Reformulation for Conversational Search"
+  },
+  "miracl": {
+    "bib": "@article{miracl,\n    title = \"{MIRACL}: A Multilingual Retrieval Dataset Covering 18 Diverse Languages\",\n    author = \"Zhang, Xinyu  and\n      Thakur, Nandan  and\n      Ogundepo, Odunayo  and\n      Kamalloo, Ehsan  and\n      Alfonso-Hermelo, David  and\n      Li, Xiaoguang  and\n      Liu, Qun  and\n      Rezagholizadeh, Mehdi  and\n      Lin, Jimmy\",\n    journal = \"Transactions of the Association for Computational Linguistics\",\n    volume = \"11\",\n    year = \"2023\",\n    address = \"Cambridge, MA\",\n    publisher = \"MIT Press\",\n    url = \"https://aclanthology.org/2023.tacl-1.63/\",\n    doi = \"10.1162/tacl_a_00595\",\n    pages = \"1114--1131\"\n}",
+    "url": "https://aclanthology.org/2023.tacl-1.63/",
+    "title": "{MIRACL}: A Multilingual Retrieval Dataset Covering 18 Diverse Languages"
+  },
+  "nllb": {
+    "bib": "@article{nllb,\n  author = {NLLB Team and Marta R. Costa-jussà and James Cross and Onur Çelebi and Maha Elbayad and Kenneth Heafield and Kevin Heffernan and Elahe Kalbassi and Janice Lam and Daniel Licht and others},\n  title = {{Scaling neural machine translation to 200 languages}},\n  year = {2024},\n  journal = {Nature},\n  doi = {10.1038/s41586-024-07335-x},\n  volume = {630},\n  number = {8018},\n  pages = {841--846},\n  url = {https://doi.org/10.1038/s41586-024-07335-x}\n}",
+    "url": "https://doi.org/10.1038/s41586-024-07335-x",
+    "title": "Scaling neural machine translation to 200 languages"
+  },
+  "fusion": {
+    "bib": "@article{fusion,\n  author = {Sebastian Bruch and Siyu Gai and Amir Ingber},\n  title = {{An Analysis of Fusion Functions for Hybrid Retrieval}},\n  year = {2023},\n  journal = {ACM Transactions on Information Systems},\n  doi = {10.1145/3596512},\n  volume = {42},\n  number = {1},\n  pages = {1--35},\n  url = {https://doi.org/10.1145/3596512}\n}",
+    "url": "https://doi.org/10.1145/3596512",
+    "title": "An Analysis of Fusion Functions for Hybrid Retrieval"
+  },
+  "ocrbench": {
+    "bib": "@article{ocrbench,\n  author = {Yuliang Liu and Zhang Li and Mingxin Huang and Biao Yang and Wenwen Yu and Chunyuan Li and Xu-Cheng Yin and Cheng-Lin Liu and Lianwen Jin and Xiang Bai},\n  title = {{OCRBench: on the hidden mystery of OCR in large multimodal models}},\n  year = {2024},\n  journal = {Science China Information Sciences},\n  doi = {10.1007/s11432-024-4235-6},\n  volume = {67},\n  number = {12},\n  eid = {220102},\n  url = {https://doi.org/10.1007/s11432-024-4235-6}\n}",
+    "url": "https://doi.org/10.1007/s11432-024-4235-6",
+    "title": "OCRBench: on the hidden mystery of OCR in large multimodal models"
+  },
+  "qwen25": {
+    "bib": "@misc{qwen25,\n  author = {Qwen and : and Yang, An and Yang, Baosong and Zhang, Beichen and Hui, Binyuan and Zheng, Bo and Yu, Bowen and Li, Chengyuan and Liu, Dayiheng and others},\n  title = {{Qwen2.5 Technical Report}},\n  year = {2024},\n  howpublished = {arXiv:2412.15115},\n  doi = {10.48550/arXiv.2412.15115},\n  url = {https://arxiv.org/abs/2412.15115}\n}",
+    "url": "https://arxiv.org/abs/2412.15115",
+    "title": "Qwen2.5 Technical Report"
+  },
+  "qwen3": {
+    "bib": "@misc{qwen3,\n  author = {Yang, An and Li, Anfeng and Yang, Baosong and Zhang, Beichen and Hui, Binyuan and Zheng, Bo and Yu, Bowen and Gao, Chang and Huang, Chengen and Lv, Chenxu and others},\n  title = {{Qwen3 Technical Report}},\n  year = {2025},\n  howpublished = {arXiv:2505.09388},\n  doi = {10.48550/arXiv.2505.09388},\n  url = {https://arxiv.org/abs/2505.09388}\n}",
+    "url": "https://arxiv.org/abs/2505.09388",
+    "title": "Qwen3 Technical Report"
+  }
+}

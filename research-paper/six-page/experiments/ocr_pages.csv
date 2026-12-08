@@ -1,0 +1,13 @@
+group,file,CER,WER,seconds,status,warnings,source,line
+German original,clauren_mimil_1815_0023.jpg,0.571157495256167,0.9130434782608695,26.139,complete,,full-page-ocr-baseline.jsonl,1
+German original,clauren_mimil_1815_0031.jpg,1,1,60.033,empty,OCR could not finish. Check the image quality and OCR language configuration. | No text extracted on page(s): 1.,full-page-ocr-baseline.jsonl,2
+German original,clauren_mimil_1815_0038.jpg,0.12531969309462915,0.4552238805970149,24.943,complete,,full-page-ocr-baseline.jsonl,3
+German resized,clauren_mimil_1815_0023.jpg,0.571157495256167,0.9130434782608695,6.18,partial,Review OCR text on page(s): 1. Recognition confidence is below 80.,full-page-ocr-resized.jsonl,1
+German resized,clauren_mimil_1815_0031.jpg,0.1383989145183175,0.475,6.647,partial,Review OCR text on page(s): 1. Recognition confidence is below 80.,full-page-ocr-resized.jsonl,2
+German resized,clauren_mimil_1815_0038.jpg,0.12531969309462915,0.4552238805970149,7.019,partial,Review OCR text on page(s): 1. Recognition confidence is below 80.,full-page-ocr-resized.jsonl,3
+Hindi printed,printed-1.png,0.7188422917897224,0.8995633187772926,38.233,complete,,hindi-printed-pages.jsonl,1
+Hindi printed,printed-5.png,0.056103575832305796,0.1797752808988764,20.44,complete,,hindi-printed-pages.jsonl,2
+Hindi printed,printed-7.png,0.18794835007173602,0.3238095238095238,16.979,complete,,hindi-printed-pages.jsonl,3
+Hindi handwritten,page-0.jpg,0.7820069204152249,0.9841269841269841,16.249,review-required,Low OCR confidence on page(s): 1.,hindi-handwritten-pages.jsonl,1
+Hindi handwritten,page-82.jpg,1,1,61.714,empty,OCR could not finish. Check the image quality and OCR language configuration. | No text extracted on page(s): 1.,hindi-handwritten-pages.jsonl,2
+Hindi handwritten,page-190.jpg,0.7277936962750716,0.9850746268656716,30.172,review-required,Low OCR confidence on page(s): 1.,hindi-handwritten-pages.jsonl,3

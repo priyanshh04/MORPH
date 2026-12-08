@@ -1,0 +1,133 @@
+key,value,unit,n,source,line_numbers,criterion
+dev_pre_builtin_success,3,cases,6,docs/evaluation-results/baseline-live.jsonl,"8,10,12,14,16,18",Answer pattern and citation-page/quote checks both pass
+dev_pre_builtin_seconds,0.011,s,6,docs/evaluation-results/baseline-live.jsonl,"8,10,12,14,16,18",Sum of recorded per-question times
+dev_pre_builtin_retrieval,4,cases,5,docs/evaluation-results/baseline-live.jsonl,"8,10,12,16,18",Required page retrieval among answerable fixtures
+dev_pre_ollama_success,4,cases,6,docs/evaluation-results/baseline-live.jsonl,"9,11,13,15,17,19",Answer pattern and citation-page/quote checks both pass
+dev_pre_ollama_seconds,44.023,s,6,docs/evaluation-results/baseline-live.jsonl,"9,11,13,15,17,19",Sum of recorded per-question times
+dev_pre_ollama_retrieval,4,cases,5,docs/evaluation-results/baseline-live.jsonl,"9,11,13,17,19",Required page retrieval among answerable fixtures
+dev_pre_verify,6,cases,7,docs/evaluation-results/baseline-live.jsonl,"1,2,3,4,5,6,7",Exact standalone Verify label or ordered labels
+dev_post_builtin_success,6,cases,6,docs/evaluation-results/revised-live-qa.jsonl,"8,10,12,14,16,18",Answer pattern and citation-page/quote checks both pass
+dev_post_builtin_seconds,0.014,s,6,docs/evaluation-results/revised-live-qa.jsonl,"8,10,12,14,16,18",Sum of recorded per-question times
+dev_post_builtin_retrieval,5,cases,5,docs/evaluation-results/revised-live-qa.jsonl,"8,10,12,16,18",Required page retrieval among answerable fixtures
+dev_post_ollama_success,6,cases,6,docs/evaluation-results/revised-live-qa.jsonl,"9,11,13,15,17,19",Answer pattern and citation-page/quote checks both pass
+dev_post_ollama_seconds,43.326,s,6,docs/evaluation-results/revised-live-qa.jsonl,"9,11,13,15,17,19",Sum of recorded per-question times
+dev_post_ollama_retrieval,5,cases,5,docs/evaluation-results/revised-live-qa.jsonl,"9,11,13,17,19",Required page retrieval among answerable fixtures
+dev_post_verify,6,cases,7,docs/evaluation-results/revised-live-qa.jsonl,"1,2,3,4,5,6,7",Exact standalone Verify label or ordered labels
+hold_initial_builtin_success,5,cases,5,docs/evaluation-results/holdout-live.jsonl,"7,9,11,13,15",Answer pattern and citation-page/quote checks both pass
+hold_initial_builtin_seconds,0.013,s,5,docs/evaluation-results/holdout-live.jsonl,"7,9,11,13,15",Sum of recorded per-question times
+hold_initial_builtin_retrieval,4,cases,4,docs/evaluation-results/holdout-live.jsonl,"7,9,13,15",Required page retrieval among answerable fixtures
+hold_initial_ollama_success,5,cases,5,docs/evaluation-results/holdout-live.jsonl,"8,10,12,14,16",Answer pattern and citation-page/quote checks both pass
+hold_initial_ollama_seconds,58.878,s,5,docs/evaluation-results/holdout-live.jsonl,"8,10,12,14,16",Sum of recorded per-question times
+hold_initial_ollama_retrieval,4,cases,4,docs/evaluation-results/holdout-live.jsonl,"8,10,14,16",Required page retrieval among answerable fixtures
+hold_initial_verify,5,cases,6,docs/evaluation-results/holdout-live.jsonl,"1,2,3,4,5,6",Exact standalone Verify label or ordered labels
+ask_before_builtin_success,5,cases,5,docs/evaluation-results/ask-holdout-before.jsonl,"7,9,11,13,15",Answer pattern and citation-page/quote checks both pass
+ask_before_builtin_seconds,0.03,s,5,docs/evaluation-results/ask-holdout-before.jsonl,"7,9,11,13,15",Sum of recorded per-question times
+ask_before_builtin_retrieval,4,cases,4,docs/evaluation-results/ask-holdout-before.jsonl,"7,9,13,15",Required page retrieval among answerable fixtures
+ask_before_ollama_success,5,cases,5,docs/evaluation-results/ask-holdout-before.jsonl,"8,10,12,14,16",Answer pattern and citation-page/quote checks both pass
+ask_before_ollama_seconds,58.545,s,5,docs/evaluation-results/ask-holdout-before.jsonl,"8,10,12,14,16",Sum of recorded per-question times
+ask_before_ollama_retrieval,4,cases,4,docs/evaluation-results/ask-holdout-before.jsonl,"8,10,14,16",Required page retrieval among answerable fixtures
+ask_before_verify,6,cases,6,docs/evaluation-results/ask-holdout-before.jsonl,"1,2,3,4,5,6",Exact standalone Verify label or ordered labels
+ask_after_builtin_success,5,cases,5,docs/evaluation-results/ask-holdout-after.jsonl,"7,9,11,13,15",Answer pattern and citation-page/quote checks both pass
+ask_after_builtin_seconds,0.022,s,5,docs/evaluation-results/ask-holdout-after.jsonl,"7,9,11,13,15",Sum of recorded per-question times
+ask_after_builtin_retrieval,4,cases,4,docs/evaluation-results/ask-holdout-after.jsonl,"7,9,13,15",Required page retrieval among answerable fixtures
+ask_after_ollama_success,5,cases,5,docs/evaluation-results/ask-holdout-after.jsonl,"8,10,12,14,16",Answer pattern and citation-page/quote checks both pass
+ask_after_ollama_seconds,43.307,s,5,docs/evaluation-results/ask-holdout-after.jsonl,"8,10,12,14,16",Sum of recorded per-question times
+ask_after_ollama_retrieval,4,cases,4,docs/evaluation-results/ask-holdout-after.jsonl,"8,10,14,16",Required page retrieval among answerable fixtures
+ask_after_verify,6,cases,6,docs/evaluation-results/ask-holdout-after.jsonl,"1,2,3,4,5,6",Exact standalone Verify label or ordered labels
+ask_qwen3_builtin_success,5,cases,5,docs/evaluation-results/ask-qwen3-holdout.jsonl,"7,9,11,13,15",Answer pattern and citation-page/quote checks both pass
+ask_qwen3_builtin_seconds,0.029,s,5,docs/evaluation-results/ask-qwen3-holdout.jsonl,"7,9,11,13,15",Sum of recorded per-question times
+ask_qwen3_builtin_retrieval,4,cases,4,docs/evaluation-results/ask-qwen3-holdout.jsonl,"7,9,13,15",Required page retrieval among answerable fixtures
+ask_qwen3_ollama_success,5,cases,5,docs/evaluation-results/ask-qwen3-holdout.jsonl,"8,10,12,14,16",Answer pattern and citation-page/quote checks both pass
+ask_qwen3_ollama_seconds,39.962,s,5,docs/evaluation-results/ask-qwen3-holdout.jsonl,"8,10,12,14,16",Sum of recorded per-question times
+ask_qwen3_ollama_retrieval,4,cases,4,docs/evaluation-results/ask-qwen3-holdout.jsonl,"8,10,14,16",Required page retrieval among answerable fixtures
+ask_qwen3_verify,6,cases,6,docs/evaluation-results/ask-qwen3-holdout.jsonl,"1,2,3,4,5,6",Exact standalone Verify label or ordered labels
+art_dev_returned,14,drafts,14,docs/evaluation-results/baseline-live.jsonl,"20,21,22,23,24,25,26,27,28,29,30,31,32,33",Returned artifact rows
+art_dev_model,13,drafts,14,docs/evaluation-results/baseline-live.jsonl,"20,21,22,23,24,25,26,27,28,29,30,31,32,33",Configured LLM provider
+art_dev_distinct,10,drafts,14,docs/evaluation-results/baseline-live.jsonl,"20,21,22,23,24,25,26,27,28,29,30,31,32,33",Exact normalized body uniqueness within this run
+art_dev_mapped,14,drafts,14,docs/evaluation-results/baseline-live.jsonl,"20,21,22,23,24,25,26,27,28,29,30,31,32,33",Every emitted marker resolves to an indexed fact
+art_dev_seconds,351.094,s,14,docs/evaluation-results/baseline-live.jsonl,"20,21,22,23,24,25,26,27,28,29,30,31,32,33",Sum of recorded per-artifact times
+art_initial_returned,14,drafts,14,docs/evaluation-results/holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Returned artifact rows
+art_initial_model,13,drafts,14,docs/evaluation-results/holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Configured LLM provider
+art_initial_distinct,13,drafts,14,docs/evaluation-results/holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Exact normalized body uniqueness within this run
+art_initial_mapped,14,drafts,14,docs/evaluation-results/holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Every emitted marker resolves to an indexed fact
+art_initial_seconds,332.318,s,14,docs/evaluation-results/holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Sum of recorded per-artifact times
+art_stage_returned,14,drafts,14,docs/evaluation-results/final-holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Returned artifact rows
+art_stage_model,14,drafts,14,docs/evaluation-results/final-holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Configured LLM provider
+art_stage_distinct,13,drafts,14,docs/evaluation-results/final-holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Exact normalized body uniqueness within this run
+art_stage_mapped,14,drafts,14,docs/evaluation-results/final-holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Every emitted marker resolves to an indexed fact
+art_stage_seconds,313.791,s,14,docs/evaluation-results/final-holdout-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Sum of recorded per-artifact times
+art_before_social_returned,14,drafts,14,docs/evaluation-results/holdout-final-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Returned artifact rows
+art_before_social_model,14,drafts,14,docs/evaluation-results/holdout-final-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Configured LLM provider
+art_before_social_distinct,13,drafts,14,docs/evaluation-results/holdout-final-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Exact normalized body uniqueness within this run
+art_before_social_mapped,14,drafts,14,docs/evaluation-results/holdout-final-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Every emitted marker resolves to an indexed fact
+art_before_social_seconds,288.678,s,14,docs/evaluation-results/holdout-final-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Sum of recorded per-artifact times
+art_final_returned,14,drafts,14,docs/evaluation-results/holdout-after-social-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Returned artifact rows
+art_final_model,14,drafts,14,docs/evaluation-results/holdout-after-social-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Configured LLM provider
+art_final_distinct,14,drafts,14,docs/evaluation-results/holdout-after-social-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Exact normalized body uniqueness within this run
+art_final_mapped,14,drafts,14,docs/evaluation-results/holdout-after-social-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Every emitted marker resolves to an indexed fact
+art_final_seconds,327.589,s,14,docs/evaluation-results/holdout-after-social-live.jsonl,"17,18,19,20,21,22,23,24,25,26,27,28,29,30",Sum of recorded per-artifact times
+full-page-ocr-baseline_1_CER,0.571157495256167,ratio,1,docs/evaluation-results/full-page-ocr-baseline.jsonl,1,Recorded value; inspect timeout/quality separately
+full-page-ocr-baseline_1_WER,0.9130434782608695,ratio,1,docs/evaluation-results/full-page-ocr-baseline.jsonl,1,Recorded value; inspect timeout/quality separately
+full-page-ocr-baseline_1_seconds,26.139,s,1,docs/evaluation-results/full-page-ocr-baseline.jsonl,1,Recorded value; inspect timeout/quality separately
+full-page-ocr-baseline_2_CER,1,ratio,1,docs/evaluation-results/full-page-ocr-baseline.jsonl,2,Recorded value; inspect timeout/quality separately
+full-page-ocr-baseline_2_WER,1,ratio,1,docs/evaluation-results/full-page-ocr-baseline.jsonl,2,Recorded value; inspect timeout/quality separately
+full-page-ocr-baseline_2_seconds,60.033,s,1,docs/evaluation-results/full-page-ocr-baseline.jsonl,2,Recorded value; inspect timeout/quality separately
+full-page-ocr-baseline_3_CER,0.12531969309462915,ratio,1,docs/evaluation-results/full-page-ocr-baseline.jsonl,3,Recorded value; inspect timeout/quality separately
+full-page-ocr-baseline_3_WER,0.4552238805970149,ratio,1,docs/evaluation-results/full-page-ocr-baseline.jsonl,3,Recorded value; inspect timeout/quality separately
+full-page-ocr-baseline_3_seconds,24.943,s,1,docs/evaluation-results/full-page-ocr-baseline.jsonl,3,Recorded value; inspect timeout/quality separately
+full-page-ocr-resized_1_CER,0.571157495256167,ratio,1,docs/evaluation-results/full-page-ocr-resized.jsonl,1,Recorded value; inspect timeout/quality separately
+full-page-ocr-resized_1_WER,0.9130434782608695,ratio,1,docs/evaluation-results/full-page-ocr-resized.jsonl,1,Recorded value; inspect timeout/quality separately
+full-page-ocr-resized_1_seconds,6.18,s,1,docs/evaluation-results/full-page-ocr-resized.jsonl,1,Recorded value; inspect timeout/quality separately
+full-page-ocr-resized_2_CER,0.1383989145183175,ratio,1,docs/evaluation-results/full-page-ocr-resized.jsonl,2,Recorded value; inspect timeout/quality separately
+full-page-ocr-resized_2_WER,0.475,ratio,1,docs/evaluation-results/full-page-ocr-resized.jsonl,2,Recorded value; inspect timeout/quality separately
+full-page-ocr-resized_2_seconds,6.647,s,1,docs/evaluation-results/full-page-ocr-resized.jsonl,2,Recorded value; inspect timeout/quality separately
+full-page-ocr-resized_3_CER,0.12531969309462915,ratio,1,docs/evaluation-results/full-page-ocr-resized.jsonl,3,Recorded value; inspect timeout/quality separately
+full-page-ocr-resized_3_WER,0.4552238805970149,ratio,1,docs/evaluation-results/full-page-ocr-resized.jsonl,3,Recorded value; inspect timeout/quality separately
+full-page-ocr-resized_3_seconds,7.019,s,1,docs/evaluation-results/full-page-ocr-resized.jsonl,3,Recorded value; inspect timeout/quality separately
+hindi-printed-pages_1_CER,0.7188422917897224,ratio,1,docs/evaluation-results/hindi-printed-pages.jsonl,1,Recorded value; inspect timeout/quality separately
+hindi-printed-pages_1_WER,0.8995633187772926,ratio,1,docs/evaluation-results/hindi-printed-pages.jsonl,1,Recorded value; inspect timeout/quality separately
+hindi-printed-pages_1_seconds,38.233,s,1,docs/evaluation-results/hindi-printed-pages.jsonl,1,Recorded value; inspect timeout/quality separately
+hindi-printed-pages_2_CER,0.056103575832305796,ratio,1,docs/evaluation-results/hindi-printed-pages.jsonl,2,Recorded value; inspect timeout/quality separately
+hindi-printed-pages_2_WER,0.1797752808988764,ratio,1,docs/evaluation-results/hindi-printed-pages.jsonl,2,Recorded value; inspect timeout/quality separately
+hindi-printed-pages_2_seconds,20.44,s,1,docs/evaluation-results/hindi-printed-pages.jsonl,2,Recorded value; inspect timeout/quality separately
+hindi-printed-pages_3_CER,0.18794835007173602,ratio,1,docs/evaluation-results/hindi-printed-pages.jsonl,3,Recorded value; inspect timeout/quality separately
+hindi-printed-pages_3_WER,0.3238095238095238,ratio,1,docs/evaluation-results/hindi-printed-pages.jsonl,3,Recorded value; inspect timeout/quality separately
+hindi-printed-pages_3_seconds,16.979,s,1,docs/evaluation-results/hindi-printed-pages.jsonl,3,Recorded value; inspect timeout/quality separately
+hindi-handwritten-pages_1_CER,0.7820069204152249,ratio,1,docs/evaluation-results/hindi-handwritten-pages.jsonl,1,Recorded value; inspect timeout/quality separately
+hindi-handwritten-pages_1_WER,0.9841269841269841,ratio,1,docs/evaluation-results/hindi-handwritten-pages.jsonl,1,Recorded value; inspect timeout/quality separately
+hindi-handwritten-pages_1_seconds,16.249,s,1,docs/evaluation-results/hindi-handwritten-pages.jsonl,1,Recorded value; inspect timeout/quality separately
+hindi-handwritten-pages_2_CER,1,ratio,1,docs/evaluation-results/hindi-handwritten-pages.jsonl,2,Recorded value; inspect timeout/quality separately
+hindi-handwritten-pages_2_WER,1,ratio,1,docs/evaluation-results/hindi-handwritten-pages.jsonl,2,Recorded value; inspect timeout/quality separately
+hindi-handwritten-pages_2_seconds,61.714,s,1,docs/evaluation-results/hindi-handwritten-pages.jsonl,2,Recorded value; inspect timeout/quality separately
+hindi-handwritten-pages_3_CER,0.7277936962750716,ratio,1,docs/evaluation-results/hindi-handwritten-pages.jsonl,3,Recorded value; inspect timeout/quality separately
+hindi-handwritten-pages_3_WER,0.9850746268656716,ratio,1,docs/evaluation-results/hindi-handwritten-pages.jsonl,3,Recorded value; inspect timeout/quality separately
+hindi-handwritten-pages_3_seconds,30.172,s,1,docs/evaluation-results/hindi-handwritten-pages.jsonl,3,Recorded value; inspect timeout/quality separately
+layout_1_cer,0,ratio,1,docs/evaluation-results/layout.jsonl,1,Normalized text error for synthetic fixture
+layout_1_bands,6,bands,6,docs/evaluation-results/layout.jsonl,1,Exact normalized band order diagnostic
+layout_2_cer,0.1544,ratio,1,docs/evaluation-results/layout.jsonl,2,Normalized text error for synthetic fixture
+layout_2_bands,4,bands,7,docs/evaluation-results/layout.jsonl,2,Exact normalized band order diagnostic
+eng_photo_cer,0,ratio,1,docs/CAPSTONE-EVALUATION.md,,Printed English phototest CER
+eng_euro_cer,0.0194,ratio,1,docs/CAPSTONE-EVALUATION.md,,Printed English eurotext CER
+eng_euro_wer,0.1061,ratio,1,docs/CAPSTONE-EVALUATION.md,,Printed English eurotext WER
+hi_lines_cer,0.1361,ratio,12,docs/OCR-BENCHMARK.md,,Historical Hindi line mean CER
+hi_lines_wer,0.3667,ratio,12,docs/OCR-BENCHMARK.md,,Historical Hindi line mean WER
+en_lines_cer,0,ratio,3,docs/OCR-BENCHMARK.md,,Historical English line mean CER and WER
+layout_recovered_notebooks,24,notebooks,1,docs/CAPSTONE-EVALUATION.md,,Recovered count with the page-one row citation
+hi_fast_warm_seconds,66.8,s,1,docs/CAPSTONE-EVALUATION.md,,Documented warmed Fast mode Hindi draft
+hi_ollama_warm_seconds,35.7,s,1,docs/CAPSTONE-EVALUATION.md,,Documented warmed shorter Ollama-mode Hindi draft
+ttft,7751,ms,1,docs/evaluation-results/ask-stream-live.jsonl,1,Single targeted runtime probe
+direct_ms,3373,ms,1,docs/evaluation-results/ask-direct-probe.jsonl,1,Single targeted runtime probe
+provider_ms,5865,ms,1,docs/evaluation-results/ask-direct-probe.jsonl,1,Single targeted runtime probe
+ram,16,GiB,1,docs/evaluation-results/ask-direct-probe.jsonl,1,Single targeted runtime probe
+assamese_page,11,page,1,docs/evaluation-results/ask-assamese-cited-date.jsonl,1,Single targeted runtime probe
+cross_language_page,[11],pages,1,docs/evaluation-results/ask-cross-language-deadline.jsonl,"1,2",Single targeted runtime probe
+article_prompts,15,prompts,15,docs/evaluation-results/ask-qwen3-article-rubric.jsonl,"1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",Descriptive rubric record; no independent semantic rating
+article_model,10,prompts,15,docs/evaluation-results/ask-qwen3-article-rubric.jsonl,"1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",Descriptive rubric record; no independent semantic rating
+article_no_cites,5,prompts,15,docs/evaluation-results/ask-qwen3-article-rubric.jsonl,"1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",Descriptive rubric record; no independent semantic rating
+article_valid_locations,10,prompts,15,docs/evaluation-results/ask-qwen3-article-rubric.jsonl,"1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",Descriptive rubric record; no independent semantic rating
+memory_prompts,8,prompts,8,docs/evaluation-results/ask-qwen3-memory-rubric.jsonl,"1,2,3,4,5,6,7,8",Descriptive rubric record; no independent semantic rating
+memory_model,7,prompts,8,docs/evaluation-results/ask-qwen3-memory-rubric.jsonl,"1,2,3,4,5,6,7,8",Descriptive rubric record; no independent semantic rating
+memory_no_cites,1,prompts,8,docs/evaluation-results/ask-qwen3-memory-rubric.jsonl,"1,2,3,4,5,6,7,8",Descriptive rubric record; no independent semantic rating
+memory_valid_locations,7,prompts,8,docs/evaluation-results/ask-qwen3-memory-rubric.jsonl,"1,2,3,4,5,6,7,8",Descriptive rubric record; no independent semantic rating
+replay_fixture_count,10,cases,10,experiments/built-in-conversation-replay.jsonl,"1,2,3,4,5,6,7,8,9,10",Eligible cases in current built-in route
+replay_success,7,cases,10,experiments/built-in-conversation-replay.jsonl,"1,2,3,4,5,6,7,8,9,10",Joint answer-pattern and citation-location check
