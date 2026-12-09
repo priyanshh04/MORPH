@@ -15,6 +15,7 @@
     "benchmark:ocr": "node tests/ocr-benchmark.js",
     "start:ollama": "node --env-file=.env.ollama.example apps/api/server.js",
     "test:ollama": "node --env-file=.env.ollama.example tests/local-model-smoke.js",
+    "test:artifacts:live": "node --env-file=.env tests/live-artifact-batch.js",
     "benchmark:capstone": "node tests/capstone-evaluation.js",
     "benchmark:capstone:live": "node --env-file=.env tests/capstone-evaluation.js --live",
     "benchmark:layout": "node tests/document-layout-evaluation.js"

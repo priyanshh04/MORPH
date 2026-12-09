@@ -1,6 +1,6 @@
 export function extractGeneratedClaims(content, minLength = 24) {
   return String(content)
-    .split(/\n|(?<=[.!?])[ \t]+(?!\s*\[\d+\])/)
+    .split(/\n|(?<=[.!?])[ \t]+(?!\s*(?:\[\d+\]|［\d+］))/)
     .map((x) => x.replace(/^\s*(?:[-•*☐]\s*|Q\d+\.\s*|A\.\s*)/i, "").trim())
     .filter((x) => x.length > minLength && !/^recommended|speaker note|source|title|key blocks/i.test(x));
 }
@@ -42,7 +42,7 @@ function claimScript(text) {
 }
 
 function bestSupport(claim, facts) {
-  const text = claim.replace(/\[\d+\]/g, "");
+  const text = claim.replace(/\[\d+\]|［\d+］/g, "");
   const terms = words(text);
   const values = evidenceValues(text);
   const negated = hasNegation(text);

@@ -350,7 +350,7 @@ async function transform(req, res, user, background = false) {
   const docs = db.documents.filter((d) => requestedIds.includes(d.id));
   if (docs.length !== requestedIds.length || docs.some((d) => !canAccess(user, d.uploadedBy))) return json(res, 404, { error: "Document not found" });
   if (docs.some(doc => doc.metadata?.quality?.reviewRequired)) return json(res, 422, {error:"Correct the extracted text before generating from this source."});
-  const requestedTypes = Array.isArray(body.outputTypes) ? body.outputTypes.slice(0, 14) : [body.outputType || "Citizen Simplifier"];
+  const requestedTypes = Array.isArray(body.outputTypes) ? body.outputTypes : [body.outputType || "Citizen Simplifier"];
   const outputTypes = [...new Set(requestedTypes)].filter((type) => OUTPUT_TYPES.includes(type));
   if (!outputTypes.length) return json(res, 400, { error: "No supported output type was requested" });
   if (background) {
@@ -358,7 +358,8 @@ async function transform(req, res, user, background = false) {
       const active = state.generation_jobs.filter(item => item.userId === user.id && ["pending", "processing"].includes(item.status));
       if (active.length >= 3) return null;
       const queued = { id: id("job"), userId: user.id, documentIds: requestedIds, status: "pending", createdAt: now(),
-        request: { generationMode: body.generationMode, audience: body.audience, tone: body.tone, length: body.length, channel: body.channel, language: body.language },
+        request: { generationMode: body.generationMode, allowSourceFallback: body.allowSourceFallback === true,
+          audience: body.audience, tone: body.tone, length: body.length, channel: body.channel, language: body.language },
         items: outputTypes.map(outputType => ({ outputType, status: "pending" })) };
       state.generation_jobs.push(queued);
       return queued;
@@ -380,18 +381,32 @@ async function generateArtifacts(db, docs, outputTypes, body, user, jobId, lease
   const facts = db.document_facts.filter((f) => docs.some((d) => d.id === f.documentId));
   const chunks = db.document_chunks.filter((c) => docs.some((d) => d.id === c.documentId));
   const merged = { ...docs[0], title: docs.map((d) => d.title).join(" + "), text: docs.map((d) => d.text).join("\n\n") };
+  let modelIssue;
   for (const outputType of outputTypes) {
     try {
       if (jobId) await setJobItem(jobId, outputType, { status: "processing" }, lease);
-      const ai = await generator.transform({ document: merged, facts, chunks, outputType, audience: body.audience || "Citizen", tone: body.tone || "Professional", length: body.length || "Medium", channel: body.channel || "Website", language: body.language || "English" });
-      if (body.generationMode === "model" && (ai.provider !== "configured-llm" || ai.translationFallback)) {
-        const failure = { outputType, status: "failed", error: "The model did not return a draft with valid source citations and the requested language. Check Ollama and retry." };
+      const ai = await generator.transform({ document: merged, facts, chunks, outputType, audience: body.audience || "Citizen", tone: body.tone || "Professional", length: body.length || "Medium", channel: body.channel || "Website", language: body.language || "English", skipModel: Boolean(modelIssue) });
+      if (["model-unavailable","model-timeout"].includes(ai.generationIssue)) modelIssue ||= ai.generationIssue;
+      const strictModel = body.generationMode === "model" && body.allowSourceFallback !== true;
+      const sourceFallback = generationMode === "model" && ai.provider !== "configured-llm";
+      const issue = ai.generationIssue === "model-unavailable" ? modelIssue : ai.generationIssue;
+      const messages = {
+        "no-evidence": "No citable facts were found in this source. Check the extracted text and analyze it again.",
+        "model-unavailable": "The configured model is unavailable. Check that Ollama is running and the configured model is present.",
+        "model-timeout": "The configured model timed out during this batch.",
+        "invalid-model-draft": "The model response did not meet the artifact format or source citation checks.",
+        "language-unavailable": "The requested language could not be generated while preserving source facts."
+      };
+      if (!ai.citationMap?.length || strictModel && (sourceFallback || ai.translationFallback)) {
+        const failure = { outputType, status: "failed", error: !ai.citationMap?.length ? messages["no-evidence"] :
+          messages[ai.translationFallback ? "language-unavailable" : issue] || "The artifact could not be generated." };
         if (jobId) await setJobItem(jobId, outputType, failure, lease);
         failures.push(failure);
         continue;
       }
       const verification = verifyOutput(ai.content, facts, ai.citationMap || []);
       const output = { id: id("out"), transformationId: id("tr"), documentIds: docs.map((d) => d.id), title: ai.title, outputType, generationMode, audience: body.audience || "Citizen", tone: body.tone || "Professional", length: body.length || "Medium", language: ai.language || "English", requestedLanguage: body.language || "English", translationProvider: ai.translationProvider, translationFallback: ai.translationFallback === true, translationWarning: ai.translationWarning, channel: body.channel || "Website", content: ai.content, provider: ai.provider, model: ai.model, citationMap: ai.citationMap, factualityScore: verification.factualityScore, citationCoverage: verification.citationCoverage, createdBy: user.id, createdAt: now(), version: 1, demo: ai.provider === "demo" };
+      if (sourceFallback) output.generationWarning = messages[issue] || "Created a draft directly from source evidence.";
       await mutateDb((wdb) => {
         wdb.transformations.push({ id: output.transformationId, documentIds: output.documentIds, requestedBy: user.id, outputType, createdAt: now() });
         if (jobId) {

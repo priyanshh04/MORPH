@@ -5,6 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import { once } from "node:events";
 import { parseUploadedContent } from "../packages/ai/document.js";
+import { OUTPUT_TYPES } from "../packages/shared/config.js";
 
 const data = await mkdtemp(path.join(os.tmpdir(), "morph-http-"));
 let child;
@@ -161,7 +162,14 @@ try {
   assert.ok(job.outputs.every(item => item.generationMode === "fast" && item.provider === "local-source-engine"));
   const strict = await call("/transformations",200,{token,body:{documentId:document.id,outputTypes:["Executive Summary"],generationMode:"model"}});
   assert.equal(strict.outputs.length,0);
-  assert.match(strict.failures[0].error,/valid source citations/);
+  assert.match(strict.failures[0].error,/configured model is unavailable/);
+  const offline = await call("/transformations",201,{token,body:{
+    documentId:document.id,outputTypes:OUTPUT_TYPES,generationMode:"model",allowSourceFallback:true
+  }});
+  assert.deepEqual(offline.failures,[]);
+  assert.equal(new Set(offline.outputs.map(item=>item.content)).size,OUTPUT_TYPES.length);
+  assert.deepEqual(offline.outputs.map(item=>item.outputType),OUTPUT_TYPES);
+  assert.ok(offline.outputs.every(item=>item.provider==="local-source-engine" && item.generationWarning && item.citationMap.length));
   const output = outputs[0];
   const artifact = "/transformations/" + output.id;
   const exportRoute = "/exports/" + output.id;
@@ -185,7 +193,7 @@ try {
   }
   assert.equal(recovered.status,"completed");
   assert.equal(recovered.outputs.length,2);
-  assert.equal((await call("/transformations",200,{token})).outputs.length,4);
+  assert.equal((await call("/transformations",200,{token})).outputs.length,4+OUTPUT_TYPES.length);
   assert.equal((await call(queued.route,200,{token})).status,"completed");
   assert.equal((await call("/generation-jobs/"+jobId,200,{token})).outputs.length,2);
   const activity = await call("/jobs",200,{token});

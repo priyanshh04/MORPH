@@ -287,6 +287,15 @@ const structuredFormats = ["Presentation Generator","Voice Script","Infographic 
 const framed = structuredFormats.map(type => frameArtifact(modelDraft,type));
 assert.equal(new Set(framed).size,4);
 assert.ok(framed.every(item => item.includes("Apply by September. [1]") && item.includes("Use the official form. [2]")));
+assert.equal(frameArtifact("Who can apply?\nA. Schools can apply. [1]", "FAQ Generator"), "Q1. Who can apply?\nA. Schools can apply. [1]");
+assert.match(frameArtifact(modelDraft,"Action Checklist"),/^☐ Apply by September\. \[1\]/);
+const checkedDraft = await new DemoAIProvider(async () => "Applications close on 21 September 2099. [1]\nApplications close on 21 September 2026. [1]\nApplications close on 21 September 2026. [1]").transform({
+  document:{title:"Grant notice"}, facts:[{id:"date-fact",claim:"Applications close on 21 September 2026."}],
+  outputType:"Executive Summary", audience:"Citizen", language:"English"
+});
+assert.equal(checkedDraft.provider,"configured-llm");
+assert.doesNotMatch(checkedDraft.content,/2099/);
+assert.equal(checkedDraft.content.match(/September 2026/g)?.length,1);
 const clauseFacts = [{claim:"The reading room will close on 12 January 2027.",page:1},{claim:"The returns desk will remain open each weekday.",page:2}];
 const compound = verifySourceClaims("The reading room will close on 12 January 2027 and the returns desk will remain open each weekday.",clauseFacts);
 assert.deepEqual(compound.claims.map(item=>item.status),["Supported","Supported"]);
